@@ -1,0 +1,11 @@
+act as an expert in regenerative forests, miyawaki forests and advanced statistical modeling like time series analysis, multimodel analysis, forecasting and simulation techniques.
+research the top 10 most recent research on both regenerative forests and miyawaki forests.
+with your knowledge, propose 5 white paper topics that center around the top most pressing ideas or problems in the fields.
+with these proposals, give your own confidence level ranking of the 'success' or possibility of making the most impact for each of the proposals.
+
+secondly and in conjunction with this work, let's design a cool interactive data visualization game.
+the visualization game is a visual representation of the earth as a 2d flat area. the objective of the game is to reduce all bad emissions by building forests. the main variable is time and existing bad emissions.
+the user must click the screen to plant a forest. the main work of the game is to create a formula that mimicks realistic simulation and prediction metrics of both how fast the forest will grow, how existing bad emissions are growing and how much a new forest can offset the existing bad emissions.
+the game should be simple, straight forward and give the user some simple instructions about clicking to plant a forest. make it realistic, where some places cannot realistically support a forest easily.
+
+what are the requirements to publish a white paper in a popular and important academic magazine about these subjects? what are the most popular academic journals or magazine in this subject? 
